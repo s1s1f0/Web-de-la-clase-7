@@ -1,0 +1,85 @@
+/* @import url(./styles.css); */
+
+.hero__models {
+    min-height: 60vh;
+    padding: 2rem 1rem;
+    color: white;
+}
+
+.hero__container-models {
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 100%;
+    align-items: center;
+}
+
+.hero__content-models {
+    padding-top: 2rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-auto-rows: minmax(20rem, 1fr);
+    gap: 1.5rem;
+}
+
+.models {
+    background-color: #282829;
+    border-radius: 10px;
+}
+
+.hero__img-models {
+    width: 100%;
+    height: 55%;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.speedester {
+    background-image: url(../assets/photo-1719980960750-d55ee4bb98f3);
+}
+
+.adventure {
+    background-image: url(../assets/photo-1764748067769-31991155ca34);
+}
+
+.racer {
+    background-image: url(../assets/photo-1758887698512-247927c96164);
+}
+
+.hero__cards-models {
+    height: 45%;
+    padding-left: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hero__link-cards-models {
+    width: 30%;
+    height: auto;
+    padding: 0.5rem 0;
+    text-align: center;
+    border-radius: 6px;
+    background-color: #f0b100;
+}
+
+.hero__link-models-info {
+    color: black;
+}
+
+@media (min-width: 768px) {
+    .hero__content-models {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero__models {
+        min-height: 30vh;
+
+    }
+    .hero__content-models {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

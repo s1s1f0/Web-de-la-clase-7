@@ -1,0 +1,94 @@
+@import url(./styles.css);
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: #131313;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.hero__container-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero__logo {
+    padding: 2rem;
+    color: white;
+}
+
+.lucide-bike {
+    color: #f0b100;
+}
+
+.hero__logo-text {
+    font-size: 1.5rem;
+}
+
+.hero__navabar-desktop {
+    display: none;
+}
+
+.navbar__menu {
+    list-style: none;
+    display: flex;
+}
+
+.hero__link-menu {
+    /* transition: 10s ease-in-out; */
+    color: white;
+}
+
+.hero__link-menu:hover {
+    padding-bottom: 0.2rem;
+    border-bottom: 2px solid white;
+}
+
+
+.navbar__menu li {
+    padding: 1rem;
+}
+
+.hero__navbar-cellphone {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-size: 1.1rem;
+}
+
+.hero__navbar-cellphone a {
+    color: white;
+}
+
+.hero__link-contact {
+    background-color: #ed8e38;
+    padding: 0.5rem 2rem;
+    border-radius: 6px;
+}
+
+.hero__menu-bars {
+    padding: 1rem;
+    display: block;
+}
+
+
+
+@media (min-width: 1024px) {
+    .hero__navabar-desktop {
+        display: flex;
+    }
+
+    .hero__navbar-cellphone {
+        display: none;
+    }
+
+    .hero__menu-bars {
+        display: none;
+    }
+
+}
